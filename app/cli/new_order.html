@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Create Order - Artesania</title>
+<script src="new_order.js" defer></script>
+</head>
+<body>
+<h2>Create a New Order</h2>
+
+<form id="orderForm">
+  <label>Name:</label><input id="clientName"><br>
+  <label>Address:</label><input id="clientAddress"><br>
+  <label>Email:</label><input id="clientEmail"><br>
+  <label>Phone:</label><input id="clientPhone"><br>
+
+  <h3>Products</h3>
+  <div class="product">
+    <input type="checkbox" value="Vase"> Vase - <span class="price">15.5</span> €
+    Qty: <input type="number" class="qty" value="1" min="1">
+  </div>
+  <div class="product">
+    <input type="checkbox" value="Plate"> Plate - <span class="price">9.9</span> €
+    Qty: <input type="number" class="qty" value="1" min="1">
+  </div>
+  <div class="product">
+    <input type="checkbox" value="Cup"> Cup - <span class="price">7.5</span> €
+    Qty: <input type="number" class="qty" value="1" min="1">
+  </div>
+
+  <button type="submit">Submit Order</button>
+</form>
+</body>
+</html>
